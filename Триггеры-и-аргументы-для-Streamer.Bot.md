@@ -65,7 +65,7 @@
 | **VK подписка (платная)** | `%userName% оформил %tier% - %duration%!` |
 | **VK награда** | `%userName% активировал награду "%rewardName%" за %rewardPrice% баллов! %message%` |
 | **VK рейд** | `Рейд от %userName% (%viewers% зрителей)!` |
-| **Boosty** | `%userName% подписался Boosty (%tier%) - %amount% %currency% (%period%)` |
+| **Boosty** | `%userName% подписался на Boosty (%tier%) - %amount% %currency% (%period%)` |
 | **Memealerts** | `%message%` |
 | **Trula Музыка** | `🎵 %message%` |
 
