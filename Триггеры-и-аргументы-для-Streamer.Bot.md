@@ -32,10 +32,10 @@
 | | `%daAmountMain%` | Сумма в рублях |
 | | `%daCurrency%` | Валюта доната |
 | | `%daMessage%` / `%message%` | Сообщение к донату |
-| | `%daCommission%` | Комиссия покрыта (true/false) * |
-| | `%daTts%` | URL озвучки * |
-| | `%daMediaTitle%` | Название медиа * |
-| | `%daMediaUrl%` | URL медиа * |
+| | `%daCommission% *` | Комиссия покрыта (true/false) |
+| | `%daTts% *` | URL озвучки |
+| | `%daMediaTitle% *` | Название медиа |
+| | `%daMediaUrl% *` | URL медиа |
 
 > `*` — доступно **только для DonationAlerts**
 
