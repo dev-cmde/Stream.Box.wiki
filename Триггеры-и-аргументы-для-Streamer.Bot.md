@@ -59,10 +59,10 @@
 
 | Тип | Шаблон |
 |-----|--------|
-| **Донат** | `%userName% - %daAmount% %daCurrency% - Stream.Box` |
-| **Донат (полный)** | `%userName% - %daAmount% %daCurrency% (%daAmountMain% RUB) - %message%` |
+| **Донат** | `%userName% - %daAmount% %daCurrency%` |
+| **Донат** | `%userName% - %daAmountMain% руб. - %message%` |
 | **VK сообщение** | `%userName%: %message%` |
-| **VK подписка (платная)** | `%userName% оформил %tier% на %duration%!` |
+| **VK подписка (платная)** | `%userName% оформил %tier% - %duration%!` |
 | **VK награда** | `%userName% активировал награду "%rewardName%" за %rewardPrice% баллов! %message%` |
 | **VK рейд** | `Рейд от %userName% (%viewers% зрителей)!` |
 | **Boosty (краткий)** | `%userName% - Boosty (%tier%) - %amount% %currency%` |
