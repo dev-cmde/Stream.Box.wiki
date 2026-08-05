@@ -36,9 +36,9 @@
 | | `%daMediaTitle%` | Название клипа * |
 | | `%daMediaUrl%` | URL клипа * |
 
-> `*` — доступно для DonationAlerts.
-
+> `*` — доступно для DonationAlerts.\
 > `**` — `%daAmount%` может быть суммой в другой валюте (у DA), а `%daAmountMain%` конвертация в рубли. Остальные сервисы работают с рублями, поэтому `%daAmount%` = `%daAmountMain%`
+
 ---
 
 ## 📁 Разное
@@ -70,8 +70,3 @@
 | **Memealerts** | `%message%` |
 | **Trula Музыка** | `🎵 %message%` |
 
----
-
-## 📌 Примечания
-
-- `%daMessage%` и `%message%` — взаимозаменяемы для донатов
