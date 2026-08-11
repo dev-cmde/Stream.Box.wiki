@@ -1,10 +1,10 @@
 # Установка интеграции
-**1. Скачайте файл Stream.Box.Main.sb и StreamBoxBridge.dll**
+**1. Скачайте файлы [Stream.Box.Main.sb](https://github.com/dev-cmde/Stream.Box/blob/main/Stream.Box.Main.sb) и [StreamBoxBridge.dll](https://github.com/dev-cmde/Stream.Box/blob/main/StreamBoxBridge.dll)**
 - Файл StreamBoxBridge.dll нужно положить в папку dlls внутри вашей папки со Streamer.Bot
 - Файл Stream.Box.Main.sb импортируйте в Streamer.Bot через меню Import
 
 **2. Создайте экшены или отредактируйте старые, назначьте триггеры**
-- Готовые примеры экшенов находятся в файле Stream.Box.Examples.sb - можете также импортировать и использовать
+- Готовые примеры экшенов находятся в файле [Stream.Box.Examples.sb](https://github.com/dev-cmde/Stream.Box/blob/main/Stream.Box.Examples.sb) - можете также импортировать и использовать
 <br/>
 
 > [!IMPORTANT]
