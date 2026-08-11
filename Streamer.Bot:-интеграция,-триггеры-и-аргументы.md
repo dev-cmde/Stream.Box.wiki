@@ -1,12 +1,23 @@
-1. Скачайте файл Stream.Box.Main.sb и StreamBoxBridge.dll
+# Установка интеграции
+**1. Скачайте файл Stream.Box.Main.sb и StreamBoxBridge.dll**
 - Файл StreamBoxBridge.dll нужно положить в папку dlls внутри вашей папки со Streamer.Bot
 - Файл Stream.Box.Main.sb импортируйте в Streamer.Bot через меню Import
-2. Создайте экшены или отредактируйте старые, назначьте триггеры
-3. Готовые примеры экшенов находятся в файле Stream.Box.Examples.sb - можете также импортировать и использовать
 
+**2. Создайте экшены или отредактируйте старые, назначьте триггеры**
+- Готовые примеры экшенов находятся в файле Stream.Box.Examples.sb - можете также импортировать и использовать
+<br/>
+
+> [!IMPORTANT]
+> **Включите Auto Connect клиента в Streamer.Bot:**\
+> Боковое меню - Servers/Clients - Custom WebSocket Clients. Откройте настройки клиента "StreamBox Main", включите Auto Connect и Reconnect
+
+> [!NOTE]
 > Триггеры автоматически появятся в разделе Custom при запуске Stream.Box
 
+
 ---
+
+# Использование данных
 
 ## 📁 VK Видео Live
 
@@ -56,10 +67,10 @@
 | | `%amount%` | Сумма подписки |
 | | `%currency%` | Валюта подписки |
 | | `%period%` | Период подписки (1 мес., 3 мес.) |
-| **Memealerts** | `%message%` | например, "Фокусник купил 5 Мемчиков" |
+| **Memealerts** | `%message%` | например, "Memealerts: Фокусник купил 5 Мемчиков" |
 | **Trula Музыка** | `%message%` | Исполнитель - Название|
 
-> У Boosty нет нормального API, поэтому используется источник DonationAlerts
+> У Boosty нет нормального API, поэтому используется источник данных DonationAlerts
 
 ---
 
