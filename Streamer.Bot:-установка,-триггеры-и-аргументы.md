@@ -101,9 +101,7 @@
 | **Донат** | `%userName% - %daAmountMain% руб. %message%` |
 | **MemeAlerts — донат в рублях** | `%userName% закинул %daAmount% %daCurrency%. %message%` |
 | **MemeAlerts — пополнение коинов** | `%userName% купил %amount% %currencyName% за %price% руб. Спасибо!` |
-| **MemeAlerts — стикер** | `%userName% прилепил стикер "%stickerName%" за %amount% %currency%` |
-| **MemeAlerts — фуллскрин** | `%userName% показал на весь экран "%stickerName%"` |
-| **MemeAlerts — мем-пушка** | `%userName% запустил мем-пушку "%stickerName%" x%stickerCount%!` |
+| **MemeAlerts — стикер** | `%userName% отправил стикер "%stickerName%" (%stickerType%) x%stickerCount% за %amount% %currency%` |
 | **VK подписка (платная)** | `%userName% оформил %tier% - %duration%!` |
 | **VK награда** | `%userName% активировал награду "%rewardName%" за %rewardPrice% баллов! %message%` |
 | **VK рейд** | `Рейд от %userName% (%viewers% зрителей)!` |
