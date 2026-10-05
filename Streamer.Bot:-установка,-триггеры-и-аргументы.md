@@ -97,10 +97,10 @@
 
 | Тип | Шаблон |
 |-----|--------|
-| **Донат** | `%userName% поддержал на %daAmount% %daCurrency%` |
 | **Донат** | `%userName% - %daAmountMain% руб. %message%` |
-| **MemeAlerts — донат в рублях** | `%userName% закинул %daAmount% %daCurrency%. %message%` |
-| **MemeAlerts — пополнение коинов** | `%userName% купил %amount% %currencyName% за %price% руб. Спасибо!` |
+| **Донат** | `%userName% поддержал на %daAmount% %daCurrency%. %message%` |
+| **MemeAlerts — донат** | `%userName% поддержал на %daAmount% %daCurrency%. %message%` |
+| **MemeAlerts — пополнение** | `%userName% купил %amount% %currencyName% за %price% руб. Спасибо!` |
 | **MemeAlerts — стикер** | `%userName% отправил стикер "%stickerName%" за %amount% %currency%` |
 | **VK подписка (платная)** | `%userName% оформил %tier% - %duration%!` |
 | **VK награда** | `%userName% активировал награду "%rewardName%" за %rewardPrice% баллов! %message%` |
